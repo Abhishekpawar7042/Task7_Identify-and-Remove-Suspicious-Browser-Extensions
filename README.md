@@ -1,0 +1,1 @@
+# Task7_Identify-and-Remove-Suspicious-Browser-Extensions
